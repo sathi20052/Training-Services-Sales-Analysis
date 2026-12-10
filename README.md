@@ -63,7 +63,7 @@ The dashboard analyzes training service sales across four regions:
 
 ## 📸 Power BI Dashboard Preview
 
-![Training Services Sales Analytics Dashboard](./Training_Services_Sales_Dashboard.webp)
+![Training Services Sales Analytics Dashboard](./Power%20BI_Dash%20board-1%28Sathish%29.png)
 
 ## 📁 Project Files
 
